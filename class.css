@@ -1,0 +1,248 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* .content{
+    width: 300px;
+    height: 600px;
+    background-color: black;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.mother-container{
+    display: flex;
+    gap: 10px;
+} */
+body{
+    background-color: black;
+}
+
+.container{
+    display: flex;
+}
+
+.first-box{
+    width: 500px;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    color: grey;
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    
+}
+
+#first-icon{
+    width: 30px;
+    height: 30px;
+    background-color: gold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.second-icon{
+    width: 32px;
+    height: 30px;
+    background-color:#141414;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circles{
+    display: flex;
+    gap: 5px;
+}
+
+.second-box{
+    width: 525px;
+    height: 300px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    margin: 10px 0px ;
+}
+
+.one-over-one{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+textarea{
+    background-color: #141414;
+    border: none;
+    color: white;
+    width: 100%;
+    height: 140px;
+}
+
+.textArea{
+    padding: 10px;
+}
+
+.hr{
+    width: 100%;
+    height: 1px;
+    background-color: grey;
+    margin: 15px 0 10px 0;
+}
+
+.under-icon{
+    border: 1px solid grey;
+    border-radius: 20px;
+    width: 40px;
+    padding: 4px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: grey;
+    font-size: 10px;
+}
+#create{
+    background-color: gold;
+    border-radius: 20px;
+    border: none;
+    font-size: 12px;
+    padding: 6px 4px;
+
+
+}
+
+.under-text{
+    display: flex;
+    justify-content: space-between;
+}
+
+.under-hr button{
+    background-color: black;
+    color:gray;
+    border-radius: 10px;
+    border: 1px solid rgb(65, 64, 64);
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+.under-hr{
+    /* display: grid;
+    padding: 5px 40px;
+    gap: 10px; */
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    /* display: flex; */
+}
+
+.under-hr div{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.third-box{
+    width: 500px;
+    height: 250px;
+    border-radius: 10px;
+    border: 1px solid grey;
+    padding: 10px 12px;
+}
+
+.seed{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(34, 30, 30);
+    border: 10px;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.under-seed{
+    color: gray;
+    font-size: 12px;
+    padding: 5px;
+}
+
+
+
+.flexed{
+    width: 200px;
+    height: 50px;
+    background-color: #202020;
+    border-radius: 10px;
+    padding: 5px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.the-flex{
+    display: flex;
+    gap: 10px;
+    /* position: relative; */
+}
+
+.flexed span{
+    color: grey;
+    font-size: 12px;
+}
+
+.flexed b {
+    color: white;
+}
+
+.hoverEffect{
+    width: 195px;
+    height: 45px;
+    background-color: #373737;
+    border-radius: 10px;
+    display: none;
+    position: absolute;
+    color: white;
+    padding: 5px 3px;
+
+}
+
+.hoverEffect span{
+    color: white;
+}
+
+.the-flex:hover .hoverEffect{
+    display: block;
+}
+
+.flexone{
+    position: relative;
+}
+
+.flextwo{
+    position: relative;
+
+}
+
+.dropdown{
+    position: absolute;
+    width: 200px;
+    height: 300px;
+    background-color: #373737;
+    border-radius: 10px;
+    margin-top: -140px;
+    display: none;
+}
+
+.flextwo:hover .dropdown {
+    display: none;
+}
+
+
+
+
+

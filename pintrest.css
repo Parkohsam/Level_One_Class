@@ -1,0 +1,424 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+body{
+    /* overflow: hidden; */
+    height: 150vh;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    height: 110px;
+    padding-left: 50px 30px;
+    margin-left: 10px;
+    cursor: pointer;
+    position: sticky;
+    top: 0;
+
+}
+
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+}
+
+.corner{
+    width: 160px;
+    border-radius: 25px;
+    height: 40px;
+    border: 1px solid gray;
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 10px;
+
+}
+
+.circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #649937;
+    color: white;
+    text-align: center;
+
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-left:hover {
+    background-color: #fcf3c0ec;
+    border-radius: 10PX;
+    
+}
+
+.corner:hover {
+    background-color: #F8F7F2;
+}
+
+.notification{
+    position: relative;
+    padding: 10px 6px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.plus99{
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    font-size: 12px;
+    text-align: center;
+    position: absolute;
+    margin-top: -30px;
+    margin-left: 10px;
+    padding: 1px;
+}
+
+.notification:hover{
+    background-color:#F8F7F2; 
+
+}
+
+.notify{
+    background-color: black;
+    color: white;
+    padding: 8px 10px;
+    position: absolute;
+    border-radius: 10px;
+    margin-top: 90px;
+    margin-left: -25px;
+    font-size: 12px;
+    display: none;
+}
+
+.notification:hover .notify{
+    display: block;
+}
+
+.message{
+    padding: 10px 5px;
+}
+
+.hoverCircle{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.profile{
+    margin-left: 20px;
+    width: 90px;
+    
+}
+
+.Account{
+    width: 140px;
+    margin-left: -110px;
+}
+
+.card{
+    width: 19.5%;
+    height: 100px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 9px;
+    padding-right: 5px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    
+}
+
+.card1{
+    background-color: #D0D1CF;
+}
+
+.card2{
+    background-color: #8B8884;
+}
+
+.card3{
+    background-color: #B6ADAA;
+}
+
+.card4{
+    background-color: #EDDDBB;
+}
+.card5{
+    background-color: #BBDBB2;
+}
+
+.for-you{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.card-images div{
+    width: 60px;
+    height: 70px;
+    border-radius: 15px;
+    border: 2px solid white;
+    background-color: black;
+    position: absolute;
+    top: -40px;
+    margin-left: 10px;
+    background-size: cover;
+    }
+
+    .card-images{
+        display: flex;
+        position: relative;
+        
+    }
+
+    .card-images div:nth-child(1){
+        transform: rotate(-10deg);
+        background-image: url(./2.png);
+        
+
+    }
+
+    .card-images div:nth-child(2){
+        background-image: url(./basket2);
+        left: 20px;
+        transform: rotate(-10deg);
+    }
+
+    .card-images div:nth-child(3){
+        background-image: url(./basket1);
+        left: 50px;
+        transform: rotate(5deg);
+    }
+
+    .card-text span:first-child{
+        font-size: 12px;
+        
+    }
+
+    .card-text span:last-child{
+        font-size: 16px;
+        font-weight: bold;
+        
+    }
+
+    .fixed{
+        width: 50px;
+        height: 50px;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+        position: fixed;
+        right: 20px;
+        bottom: 10px;
+        cursor: pointer;
+    }
+
+    .fixedHover{
+        background-color: black;
+        color: white;
+        padding: 5px 8px;
+        text-align: center;
+        border-radius: 15px;
+        font-size: 10px;
+        position: absolute;
+        top: -10px;
+        display: none;
+    }
+
+    .fixed:hover .fixedHover{
+        display: block;
+    }
+
+    main{
+        margin: 20px 10px;
+        display: flex;
+        gap: 20px;
+    }
+
+    .col-card-image{
+        width: 200px;
+        height: 300px;
+        border-radius: 20px;
+        background-size: cover;
+        position: center;
+        display: flex;
+        flex-direction: column;
+        gap: 200px;
+    }
+
+    .cci1{
+    background-image: url("./jumia\ 1.jpg");
+    }
+
+    .cci2{
+        background-image: url("./jumia\ 2.jpg");
+    }
+
+    .cci3{
+        background-image: url("./jumia\ 3.jpg");
+    }
+
+    .cci4{
+        background-image: url(./basket1);
+    }
+
+    .cci5{
+        background-image: url("./basket2");
+    }
+
+    .col-card-text{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 5px;
+        position: relative;
+    }
+
+    .more{
+        padding: 5px;
+    }
+
+    .more:hover {
+    background-color: rgb(224, 158, 35);
+    border-radius: 40%;
+    cursor: pointer;
+    
+    }
+    .toolsParent:hover .moreTools{
+        display: block;
+    }
+
+    .moreTools{
+        width: 300px;
+        height: 220px;
+        background-color:white;
+        border-radius: 15px;
+        padding: 15px;
+        position: absolute;
+        left: 60px;
+        top: -219px;
+        border: 1px solid black;
+        display: none;
+    }
+
+    .tools{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    .tools:hover{
+        background-color: #f6f6f3;
+        border-radius: 10px;
+        
+    }
+
+    a{
+        color: black;
+        text-decoration: none;
+
+    }
+
+    a:hover{
+        text-decoration:underline;
+    }
+
+    .col-card-image:hover{
+        background-color: rgb(0, 0, 0, 0.5);
+        background-blend-mode: overlay;
+    }
+
+    .design{
+        color:rgb(250, 153, 153);
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .Save{
+        background-color: red;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .card-top{
+        display: flex;
+        padding-top: 10px;
+        display: none;
+    }
+
+    .design-btn{
+        display: flex;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .design-btn:hover{
+        background-color: #26282841;
+    }
+
+    .visit, .share{
+        background-color: white;
+        border-radius: 10px;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+    }
+
+    .card-bottom{
+        display: flex;
+        justify-content: space-between;
+        /* gap: 60px;
+        bottom: 80px;
+        position: absolute;
+        margin-left: 2px; */
+        display: none;
+    }
+
+    .col-card-image:hover .card-top{
+        display: flex;
+    }
+    
+
+    .col-card-image:hover .card-bottom{
+    display: flex;
+    }
+    
+    .gradient{
+        width: 100px;
+        height: 90vh;
+        background-color: #649937;
+    }
+
+
+    
+
+
+
+
+

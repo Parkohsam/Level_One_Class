@@ -1,0 +1,192 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.body{
+    background-color: black;
+    
+
+}
+
+.section{
+    display: flex;
+    gap: 20px;
+  
+    
+
+
+}
+
+.container{
+    width: 600px;
+    height: 60px;
+    border: 100px;
+    border-radius: 25px;
+    border: rgb(85, 84, 84) 2px solid;
+    margin: 10px;
+    color: white;
+}
+
+#div{
+    width: 600px;
+    height: 300px ;
+    border: 100px;
+    border-radius: 25px;
+    border: rgb(85, 84, 84) 2px solid;
+    margin:  10px;
+    color: white;
+    
+  
+    }
+
+    .filter-btn.active{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: px;
+        padding: 100px;
+    }
+
+    .filter1-btn{
+        background-color: #2c2c2c;
+        color: #fff;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .filter2-btn{
+
+    }
+
+
+
+
+.contain{
+    width: 600px;
+    height:200px ;
+    border: 100px;
+    border-radius: 25px;
+    border: rgb(85, 84, 84) 2px solid;
+    margin:  10px;
+}
+
+.inner1-contain{
+    width: 560px;
+    height: 30px;
+    border: 80px;
+    border-radius: 12px;
+    border: rgb(85, 84, 84) 2px solid;
+    padding: 10px ;
+    margin: 6px auto;
+    padding-top: 10px;
+    color: white;
+    font-size: small;
+    font-weight: 50px;
+    }
+    .paragraph{
+        color: rgb(110, 107, 107);
+    }
+
+    .inner2-contain{
+        display: flex;
+        gap: 2px;
+        }
+
+    .insider1-contain{
+    width: 270px;
+    height: 30px;
+    border: 80px;
+    border-radius: 12px;
+    border: rgb(85, 84, 84) 2px solid;
+    padding: 10px ;
+    margin: 6px auto;
+    padding-top: 10px;
+    color: white;
+    font-size: small;
+    font-weight: 50px;
+    }
+
+    .insider2-contain{
+        width: 270px;
+    height: 30px;
+    border: 80px;
+    border-radius: 12px;
+    border: rgb(85, 84, 84) 2px solid;
+    padding: 10px ;
+    margin: 6px auto;
+    padding-top: 10px;
+    color: white;
+    font-size: small;
+    font-weight: 50px;
+    }
+
+    .inner3-contain{
+        border-top: rgb(27, 25, 25) 2px solid;
+    }
+
+
+    .images-container{
+        width: 200px;
+        height: 280px;
+        border-radius: 10px;
+        border: wheat solid 2px;
+        margin:10px auto;
+        display: flex;
+        }
+
+        .image{
+            display: flex;
+            gap: 20px;
+            
+        
+        }
+
+        .images{
+            display: flex;
+            gap: 20px;
+        }
+
+        .image1{
+            background-image: url(./image/software1.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .image2{
+            background-image: url(./image/software2.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .image3{
+            background-image: url(./image/software3.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            
+        }
+
+        .image4{
+            background-image: url(./image/software4.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .btn{
+            margin: 200px auto;
+        }
+
+
+    
+
+
+   
+    
+
+    
+        
+
+    
